@@ -16,11 +16,9 @@ data/dataset -> dataset iz medicinskog korpusa
 - Python 3.13+
 - pip
 - ffmpeg
+- Okolišna varijabla s HuggingFace API tokenom 
+- Okolišna varijabla s OpenAI API tokenom
 
-##Zahtjevi sustava - Linux
-
-Obuhvaća zahtjeve sustava za Windows te korištenje drugih tkinter biblioteka za GUI, no ako to nije izvedivo koristiti browser inačicu u src/ai2.python
- 
 ## Instalacija
 
 git clone https://github.com/Ivor01/AIMED
@@ -28,10 +26,6 @@ cd AIMED
 pip install -r requirements.txt
 
 ## Pokretanje
-cd AIMED/src
+cd AIMED
 python AIMED.py
 
-
-## Whisper model
-
-Za korištenje fine tuneane verzije Whisper modela potrebna je zasebno preuzimanje modela zbog njegove veličine.

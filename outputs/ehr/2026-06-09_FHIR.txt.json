@@ -1,0 +1,55 @@
+{
+    "resourceType": "Bundle",
+    "type": "document",
+    "entry": [
+        {
+            "resource": {
+                "resourceType": "Composition",
+                "status": "preliminary",
+                "title": "AI generirani klinički zapis",
+                "date": "2026-06-09T20:52:42",
+                "subject": {
+                    "reference": "Patient/"
+                },
+                "encounter": {
+                    "display": "Opće"
+                },
+                "author": [
+                    {
+                        "display": ""
+                    }
+                ],
+                "section": [
+                    {
+                        "title": "Subjective",
+                        "text": {
+                            "status": "generated",
+                            "div": "<div><ul><li>kašalj (sadašnje) - mam već par dana kašljim</li><li>povišena tjelesna temperatura (povijest) - Imala sam, oko 37 ili 38</li><li>suh kašalj (isključeno) - nije suh nego iskašljavam</li><li>iskašljavanje žučkastog sputuma (sadašnje) - Više iskašljavam, onako žučkasto</li><li>bol u prsima desna strana (sadašnje) - malo me streže s desne strane</li><li>otežano disanje (isključeno) - negusim se</li><li>bronhitis (povijest) - Imao sam brohitis prije par godina</li><li>astma (isključeno) - asmu nemam</li></ul></div>"
+                        }
+                    },
+                    {
+                        "title": "Objective",
+                        "text": {
+                            "status": "generated",
+                            "div": "<div><ul><li>hropci na bazalnom dijelu desnog pluća (sadašnje) - Čuvaju se hropci bazala na desnom</li></ul></div>"
+                        }
+                    },
+                    {
+                        "title": "Assessment",
+                        "text": {
+                            "status": "generated",
+                            "div": "<div><ul><li>upala pluća (uvjetno_plan) - Treba isključiti upalu pluča</li></ul></div>"
+                        }
+                    },
+                    {
+                        "title": "Plan",
+                        "text": {
+                            "status": "generated",
+                            "div": "<div><ul><li>{'type': 'TEMP', 'name': 'CRP', 'status': 'planirano', 'evidence': 'Napravit ćemo CRP', 'utterance_id': 'utt_13'}</li><li>{'type': 'TEMP', 'name': 'kompletna krvna slika', 'status': 'planirano', 'evidence': 'kompletno karnu sliku', 'utterance_id': 'utt_13'}</li><li>{'type': 'TEMP', 'name': 'RTG pluća', 'status': 'planirano', 'evidence': 'RTG pluča', 'utterance_id': 'utt_13'}</li><li>{'type': 'TEMP', 'name': 'antibiotici ako CRP i RTG upućuju na bakterijsku infekciju', 'status': 'uvjet_plan', 'evidence': 'Ako CRP i radiološki nasbud upućivaju na bakterijsku infekciju, uvećemo antibiotisku terapiju', 'utterance_id': 'utt_16'}</li></ul></div>"
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

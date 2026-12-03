@@ -1,0 +1,210 @@
+{
+  "record_metadata": {
+    "record_id": "ehr-5d45b8ce-4ba5-4327-b9d4-9053d6f96a67",
+    "created_at": "2026-06-10T00:29:59",
+    "created_by": "system",
+    "schema_version": "1.0"
+  },
+  "patient": {
+    "patient_id": "123",
+    "age": 28,
+    "sex": "M",
+    "source": "doctor_input"
+  },
+  "encounter": {
+    "date": "10.06.2026",
+    "type": "Opće",
+    "department": "Opća",
+    "reason_for_visit": "bol u prsima",
+    "source": "doctor_input"
+  },
+  "practitioner": {
+    "practitioner_id": null,
+    "name": "Horvat",
+    "department": "Opća",
+    "source": "doctor_input"
+  },
+  "clinical_note": {
+    "format": "SOAP",
+    "subjective": [
+      {
+        "data": {
+          "text": "bol u prsima",
+          "normalized_name": "bol u prsima",
+          "kategorija": "simptom",
+          "status": "sadašnje",
+          "sigurnost": "sigurno",
+          "temporalnost": "sadašnje",
+          "speaker": "Pacijent",
+          "duration": "jutros",
+          "severity": "NA",
+          "body_location": "prsima",
+          "value": null,
+          "unit": null,
+          "evidence": "imali bol u prsima jutros",
+          "utterance_id": "utt_2"
+        },
+        "source": "ai_extracted",
+        "review": "čeka_potvrdu"
+      },
+      {
+        "data": {
+          "text": "pritisak u sredini prsiju",
+          "normalized_name": "pritisak u prsima",
+          "kategorija": "simptom",
+          "status": "sadašnje",
+          "sigurnost": "sigurno",
+          "temporalnost": "sadašnje",
+          "speaker": "Pacijent",
+          "duration": "deset minuta",
+          "severity": "NA",
+          "body_location": "sredina prsiju",
+          "value": null,
+          "unit": null,
+          "evidence": "Tu, u sredini, kao neki pritisak, travalo je deset minuta",
+          "utterance_id": "utt_4"
+        },
+        "source": "ai_extracted",
+        "review": "čeka_potvrdu"
+      },
+      {
+        "data": {
+          "text": "bol širi se u lijevu ruku",
+          "normalized_name": "propagacija boli u lijevu ruku",
+          "kategorija": "simptom",
+          "status": "sadašnje",
+          "sigurnost": "malo vjerojatno",
+          "temporalnost": "sadašnje",
+          "speaker": "Pacijent",
+          "duration": "NA",
+          "severity": "NA",
+          "body_location": "lijeva ruka",
+          "value": null,
+          "unit": null,
+          "evidence": "malo u lijevu ruku, ali to opet nisam siguran",
+          "utterance_id": "utt_6"
+        },
+        "source": "ai_extracted",
+        "review": "čeka_potvrdu"
+      },
+      {
+        "data": {
+          "text": "preznojavanje",
+          "normalized_name": "preznojavanje",
+          "kategorija": "simptom",
+          "status": "sadašnje",
+          "sigurnost": "sigurno",
+          "temporalnost": "sadašnje",
+          "speaker": "Pacijent",
+          "duration": "NA",
+          "severity": "NA",
+          "body_location": "NA",
+          "value": null,
+          "unit": null,
+          "evidence": "Preznojio se, jesam da",
+          "utterance_id": "utt_8"
+        },
+        "source": "ai_extracted",
+        "review": "čeka_potvrdu"
+      },
+      {
+        "data": {
+          "text": "slabost",
+          "normalized_name": "slabost",
+          "kategorija": "simptom",
+          "status": "sadašnje",
+          "sigurnost": "sigurno",
+          "temporalnost": "sadašnje",
+          "speaker": "Pacijent",
+          "duration": "NA",
+          "severity": "dobro izražena",
+          "body_location": "NA",
+          "value": null,
+          "unit": null,
+          "evidence": "usjeća vam se dosta slabo",
+          "utterance_id": "utt_8"
+        },
+        "source": "ai_extracted",
+        "review": "čeka_potvrdu"
+      },
+      {
+        "data": {
+          "text": "povišeni krvni tlak",
+          "normalized_name": "arterijska hipertenzija",
+          "kategorija": "dijagnoze",
+          "status": "sadašnje",
+          "sigurnost": "sigurno",
+          "temporalnost": "kronično",
+          "speaker": "Pacijent",
+          "duration": "NA",
+          "severity": "NA",
+          "body_location": "NA",
+          "value": null,
+          "unit": null,
+          "evidence": "Tlak imam, zato pijem tablete",
+          "utterance_id": "utt_10"
+        },
+        "source": "ai_extracted",
+        "review": "čeka_potvrdu"
+      },
+      {
+        "data": {
+          "text": "uzimanje tableta za tlak",
+          "normalized_name": "terapija za arterijsku hipertenziju",
+          "kategorija": "lijekovi",
+          "status": "sadašnje",
+          "sigurnost": "sigurno",
+          "temporalnost": "kronično",
+          "speaker": "Pacijent",
+          "duration": "NA",
+          "severity": "NA",
+          "body_location": "NA",
+          "value": null,
+          "unit": null,
+          "evidence": "pijem tablete",
+          "utterance_id": "utt_10"
+        },
+        "source": "ai_extracted",
+        "review": "čeka_potvrdu"
+      }
+    ],
+    "objective": [],
+    "assessment": [],
+    "plan": [
+      {
+        "data": {
+          "type": "TEMP",
+          "name": "EKG",
+          "status": "planirano",
+          "evidence": "treba iskljužiti akutni koronarni sindrom, nam potrebno ima učiniti EKG",
+          "utterance_id": "utt_12"
+        },
+        "source": "ai_extracted",
+        "review": "čeka_potvrdu"
+      },
+      {
+        "data": {
+          "type": "TEMP",
+          "name": "određivanje troponina",
+          "status": "planirano",
+          "evidence": "nam potrebno ima učiniti EKG i odrediti troponin",
+          "utterance_id": "utt_12"
+        },
+        "source": "ai_extracted",
+        "review": "čeka_potvrdu"
+      },
+      {
+        "data": {
+          "type": "TEMP",
+          "name": "hitna obrada zbog simptoma",
+          "status": "planirano",
+          "evidence": "ovakve sintome treba raditi hitno",
+          "utterance_id": "utt_14"
+        },
+        "source": "ai_extracted",
+        "review": "čeka_potvrdu"
+      }
+    ],
+    "summary": "Pacijent je jutros imao bol u prsima karakteriziranu kao pritisak u sredini prsiju koji je trajao deset minuta. Navodi moguće blago širenje boli prema lijevoj ruci, no to smatra malo vjerojatnim. Uz to, prisutno je preznojavanje i dobro izražena slabost. Pacijent ima poznatu kroničnu arterijsku hipertenziju te redovito uzima terapiju za tlak. U svjetlu simptoma planirana je hitna obrada uključujući EKG i određivanje troponina radi isključenja akutnog koronarnog sindroma."
+  }
+}

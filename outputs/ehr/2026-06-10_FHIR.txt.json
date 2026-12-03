@@ -1,0 +1,55 @@
+{
+    "resourceType": "Bundle",
+    "type": "document",
+    "entry": [
+        {
+            "resource": {
+                "resourceType": "Composition",
+                "status": "preliminary",
+                "title": "AI generirani klinički zapis",
+                "date": "2026-06-10T00:29:59",
+                "subject": {
+                    "reference": "Patient/123"
+                },
+                "encounter": {
+                    "display": "Opće"
+                },
+                "author": [
+                    {
+                        "display": "Horvat"
+                    }
+                ],
+                "section": [
+                    {
+                        "title": "Subjective",
+                        "text": {
+                            "status": "generated",
+                            "div": "<div><ul><li>bol u prsima (sadašnje) - imali bol u prsima jutros</li><li>pritisak u prsima (sadašnje) - Tu, u sredini, kao neki pritisak, travalo je deset minuta</li><li>propagacija boli u lijevu ruku (sadašnje) - malo u lijevu ruku, ali to opet nisam siguran</li><li>preznojavanje (sadašnje) - Preznojio se, jesam da</li><li>slabost (sadašnje) - usjeća vam se dosta slabo</li><li>arterijska hipertenzija (sadašnje) - Tlak imam, zato pijem tablete</li><li>terapija za arterijsku hipertenziju (sadašnje) - pijem tablete</li></ul></div>"
+                        }
+                    },
+                    {
+                        "title": "Objective",
+                        "text": {
+                            "status": "generated",
+                            "div": "<div>Nema podataka.</div>"
+                        }
+                    },
+                    {
+                        "title": "Assessment",
+                        "text": {
+                            "status": "generated",
+                            "div": "<div>Nema podataka.</div>"
+                        }
+                    },
+                    {
+                        "title": "Plan",
+                        "text": {
+                            "status": "generated",
+                            "div": "<div><ul><li>{'type': 'TEMP', 'name': 'EKG', 'status': 'planirano', 'evidence': 'treba iskljužiti akutni koronarni sindrom, nam potrebno ima učiniti EKG', 'utterance_id': 'utt_12'}</li><li>{'type': 'TEMP', 'name': 'određivanje troponina', 'status': 'planirano', 'evidence': 'nam potrebno ima učiniti EKG i odrediti troponin', 'utterance_id': 'utt_12'}</li><li>{'type': 'TEMP', 'name': 'hitna obrada zbog simptoma', 'status': 'planirano', 'evidence': 'ovakve sintome treba raditi hitno', 'utterance_id': 'utt_14'}</li></ul></div>"
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}
