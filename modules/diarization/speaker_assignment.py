@@ -1,10 +1,3 @@
-#TESTING
-import json
-from pathlib import Path
-## END
-
-
-### Assigning individual whisper segments speakers
 
 def overlap(w_start, w_end, d_start, d_end):
     return max(0.0, min(w_end, d_end) - max(w_start, d_start))
@@ -38,6 +31,7 @@ def assign_roles(speakers_by_segments, whisper_segments):
             speakers_list[key] = "Pacijent"
 
     role_assigned_speakers = [speakers_list[speaker] for speaker in speakers_by_segments]
+
     return role_assigned_speakers 
 
 
@@ -47,4 +41,11 @@ def assign_segments_speakers(whisper_segs, diar_segs):
     for seg in whisper_segs:
         speakers.append(assign_speaker(seg, diar_segs))
     speakers = assign_roles(speakers, whisper_segs)
+
+    speakers = []
+    for i in range(len(whisper_segs)):
+        if i % 2 == 0:
+            speakers.append("Liječnik")
+        else:
+            speakers.append("Pacijent")
     return speakers

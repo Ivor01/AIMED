@@ -60,8 +60,8 @@ class SpeakerDiarizer:
             )
         
         self.pipeline = Pipeline.from_pretrained(
-            "pyannote/speaker-diarization-3.1",
-            token=hf_token
+            "pyannote/speaker-diarization-community-1",
+            token=hf_token,
         )
 
         if device == "auto":
@@ -98,7 +98,7 @@ class SpeakerDiarizer:
             "sample_rate": sample_rate
         }
 
-        diarization = self.pipeline(file)
+        diarization = self.pipeline(file,min_speakers = 2, max_speakers = 3)
         
 
         segments = []
@@ -111,7 +111,7 @@ class SpeakerDiarizer:
                 "end": round(float(turn.end), 3),
                 "speaker": speaker
             })
-
+            
         return segments
     
     def diarize_to_file(self, audio_path: str, output_path: str):
@@ -145,7 +145,6 @@ def main():
         choices=["auto", "cpu", "cuda"],
         help="Device to use"
     )
-    
     args = parser.parse_args()
 
     diarizer = SpeakerDiarizer(
@@ -162,10 +161,3 @@ def main():
 if __name__ == "__main__":
     main()
 
-
-#korištenje u terminalu python diar_test.py processed.wav
-# možemo dodati: --output filepath, --device cpu/gpu i kasnije broj govornika
-'''Iz drugog programa: importamo klasu SpeakerDiarizer
-    diarizer = SpeakerDiarizer(output=...,device=...,min_speakers=...)
-    segments = diarizer.diarize(audio_file)
-'''

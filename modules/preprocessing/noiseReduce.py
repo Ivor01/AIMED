@@ -19,5 +19,3 @@ def preprocess_with_ffmpeg(input_path: str) -> None:
         output_path,
     ]
     subprocess.run(cmd, check=True)
-
-#USAGE: void preprocess_with_ffmpeg(input_path,output_path)

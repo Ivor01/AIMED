@@ -1,9 +1,12 @@
 {
-    "summary": "Pacijent se žali na kroničnu bol u koljenu koja traje dva tjedna s prekidima. Ne izvještava o radnoj ozljedi u prošlosti. Trenutno koristi Ibuprofen za liječenje. Planirano je propisati terapiju.",
+    "summary": "Pacijent je jutros prijavio bol u prsima opisana kao pritisak u sredini prsnog koša koja je trajala deset minuta. Također je spomenuto moguće širenje boli u lijevu ruku, međutim pacijent nije potpuno siguran u tu pritužbu. Uz to, prisutni su simptomi preznojavanja i značajne slabosti. Postoji poznata kronična dijagnoza arterijske hipertenzije za koju pacijent koristi antihipertenzivne lijekove, no terapiju ne uzima redovito. Liječnik navodi da je potrebno isključiti akutni koronarni sindrom, što uključuje planirano izvođenje EKG-a i određivanje troponina.",
     "used_facts": [
-        "utt_5",
-        "utt_7",
-        "utt_9",
-        "utt_10"
+        "utt_2",
+        "utt_4",
+        "utt_6",
+        "utt_8",
+        "utt_10",
+        "utt_11",
+        "utt_12"
     ]
 }

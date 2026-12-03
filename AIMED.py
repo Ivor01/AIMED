@@ -148,6 +148,7 @@ def get_input_metadata():
 def diarize(audio_file, whisper_segs):
     diarizer = sDi()
     segs = diarizer.diarize(audio_file)
+    save_dict("Diarization", segs, "Recognized speakers", ".json")
     speakers = assign_segments_speakers(whisper_segs, segs)
     return speakers
 # ---------------- AUDIO RECORDING ----------------
@@ -222,41 +223,6 @@ def update_timer():
     timer_id = root.after(1000, update_timer)
 
 # ---------------- DOCUMENT ----------------
-def generiraj_dokument():
-    if not transcript_box.get("1.0", tk.END).strip():
-        messagebox.showwarning("Greška", "Prvo transkribiraj audio!")
-        return
-    dokument_box.delete("1.0", tk.END)
-    template = f"""
-MEDICINSKI IZVJEŠTAJ
--------------------
-Pacijent: {ime_entry.get()} {prezime_entry.get()}
-OIB pacijenta: {id_entry.get()}
-Liječnik: {lijecnik_entry.get()}
-Datum: {datum_label['text']}
-
-TRANSKRIPT:
-{transcript_box.get("1.0", tk.END)}
-
-PREPORUKE:
-Analgetici i mirovanje.
-"""
-    dokument_box.insert(tk.END, template)
-    status_label.config(text="Dokument generiran")
-
-"""def spremi_dokument():
-    if not dokument_box.get("1.0", tk.END).strip():
-        messagebox.showwarning("Greška", "Nema dokumenta za spremiti!")
-        return
-    ime = ime_entry.get()
-    prezime = prezime_entry.get()
-    if not ime or not prezime:
-        messagebox.showwarning("Greška", "Unesite ime i prezime pacijenta")
-        return
-    filename = f"{datetime.now().date()}_{ime}_{prezime}_dijagnoza.txt"
-    with open(filename, "w", encoding="utf-8") as f:
-        f.write(dokument_box.get("1.0", tk.END))
-    messagebox.showinfo("Spremljeno", f"Dokument spremljen kao:\n{filename}")"""
 
 def transkribiraj_manual():
     global uploaded_file, transcript_json
@@ -284,6 +250,7 @@ def transkribiraj_manual():
     transcript = transcript_to_text(transcript,speakers_ordered)
     transcript_box.delete("1.0", tk.END)
     transcript_box.insert(tk.END, transcript)
+    save_dict("Diarization",transcript_json, "DiarizationOutput", ".json")
     status_label.config(text=elapsed)
     # Omogući dokument gumbi nakon transkripta
     gen_btn.config(state="normal")

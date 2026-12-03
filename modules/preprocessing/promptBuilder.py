@@ -1,6 +1,3 @@
-# -----------------------------
-# Prompt handling
-# -----------------------------
 import json
 import os
 
@@ -107,16 +104,14 @@ def combine_jsons(folder_path):
     combined_texts = []
 
     if not os.path.exists(folder_path):
-        return combined_texts  # Folder does not exist, return empty list
+        return combined_texts 
 
-    # Loop over all files in the folder
     for filename in os.listdir(folder_path):
         if filename.lower().endswith(".json"):
             file_path = os.path.join(folder_path, filename)
             try:
                 with open(file_path, "r", encoding="utf-8") as f:
                     data = json.load(f)
-                # Extract "text" field
                 for item in data:
                     if isinstance(item, dict) and "text" in item:
                         combined_texts.append(item["text"].strip())

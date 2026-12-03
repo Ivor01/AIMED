@@ -16,11 +16,6 @@ class ElectronicRecorder:
             ehr_record=internalEHR,
             output_path="outputs/ehr/internal_ehr_demo.json",
         )
-        """
-        exporter.save_dict_to_file(
-            data=fhir_bundle,
-            output_path="outputs/ehr/fhir_bundle_demo.json",
-        )"""
         return fhir_bundle
 
         

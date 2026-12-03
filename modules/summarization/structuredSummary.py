@@ -43,7 +43,7 @@ class StructuredSummaryGenerator:
     def get_history(self, med_entities):
         symptoms = ""
         for entity in med_entities:
-            if entity["kategorija"]=="simptom":
+            if entity["kategorija"]=="simptom" or entity["kategorija"]=="dijagnoze": 
                 if entity["status"]=="povijest":
                     if entity["normalized_name"] != "NA":
                         symptoms+= f"- {entity["normalized_name"]};\n"

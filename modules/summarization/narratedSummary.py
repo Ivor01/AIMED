@@ -30,13 +30,4 @@ class NarratedSummaryGenerator:
             ], text_format=StyledMedicalNote
         )
         return (response.output_parsed).model_dump()
-    #Višak?
-    def segs_to_text(self,segs):
-        lines = []
-        for seg in segs:
-            lines.append(
-                f"utterance_id:{seg.utterance_id} | speaker:{seg.speaker} |"
-                f"start-end:{seg.start}-{seg.end} text: {seg.text}"
-            )
-
-        return "\n".join(lines)
+   

@@ -43,7 +43,9 @@ Temporalnost =Literal[
     "nepoznato"
 ]
 
-TipPlana = Literal["TEMP"]
+TipPlana = Literal[
+    "Plan dijagnoze",
+    "Plan liječenja"]
 
 class InputUtterance(BaseModel):
     utterance_id: str
@@ -69,7 +71,6 @@ class MedicalEntity(BaseModel):
     temporalnost: Temporalnost = "nepoznato"
 
     speaker: Uloga = "nepoznato"
-    #experiencer: str = "pacijent"
     
     duration: Optional[str] = None
     severity: Optional[str] = None
@@ -85,8 +86,6 @@ class TipPlana(BaseModel):
     type: TipPlana
     name: str
     status: Literal["planirano", "uvjet_plan", "preporučeno"]
-    #condition: Optional[str] = None
-    #timeframe: Optional[str] = None
     evidence: str
     utterance_id: str
 

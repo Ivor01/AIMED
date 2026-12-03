@@ -1,0 +1,100 @@
+[
+    {
+        "utterance_id": "utt_1",
+        "speaker": "Liječnik",
+        "start": 0.56,
+        "end": 2.6,
+        "text": "Dobar dan, što vas je dobro danas?"
+    },
+    {
+        "utterance_id": "utt_2",
+        "speaker": "Pacijent",
+        "start": 2.6,
+        "end": 6.8,
+        "text": "Dobar dan, imala sam neku bol u prsima jutros, pa sam se malo prepao."
+    },
+    {
+        "utterance_id": "utt_3",
+        "speaker": "Liječnik",
+        "start": 6.8,
+        "end": 8.6,
+        "text": "Gdje se točno osjećali boli?"
+    },
+    {
+        "utterance_id": "utt_4",
+        "speaker": "Pacijent",
+        "start": 8.6,
+        "end": 13.0,
+        "text": "Tu, u sredini, kao neki pritisak, travalo je deset minuta."
+    },
+    {
+        "utterance_id": "utt_5",
+        "speaker": "Liječnik",
+        "start": 13.0,
+        "end": 16.6,
+        "text": "Vidim, je li se bol širila u ruku, vrat ili leđa?"
+    },
+    {
+        "utterance_id": "utt_6",
+        "speaker": "Pacijent",
+        "start": 16.6,
+        "end": 21.8,
+        "text": "Je, je, malo u lijevu ruku, ali to opet nisam siguran, možda sam se samo uspaničio."
+    },
+    {
+        "utterance_id": "utt_7",
+        "speaker": "Liječnik",
+        "start": 21.8,
+        "end": 27.0,
+        "text": "A jest li se zanjeg dana pretrenala znojili, mučili važe udac ili neostalak zraka?"
+    },
+    {
+        "utterance_id": "utt_8",
+        "speaker": "Pacijent",
+        "start": 27.2,
+        "end": 30.2,
+        "text": "Preznojio se, jesam da, i usjeća vam se dosta slabo."
+    },
+    {
+        "utterance_id": "utt_9",
+        "speaker": "Liječnik",
+        "start": 30.2,
+        "end": 34.2,
+        "text": "A imate li inače povično tlak, šešno bolest, povična vasnoća?"
+    },
+    {
+        "utterance_id": "utt_10",
+        "speaker": "Pacijent",
+        "start": 34.2,
+        "end": 39.2,
+        "text": "Tlak imam, zato pijem tablete, ali ne baš redovito, znate kak je."
+    },
+    {
+        "utterance_id": "utt_11",
+        "speaker": "Liječnik",
+        "start": 39.2,
+        "end": 47.2,
+        "text": "Zbog retrosrealne boli s propagacijom u lijevu ruku i vegetatinim svitovima, treba iskljužiti akutni koronarni sindrom,"
+    },
+    {
+        "utterance_id": "utt_12",
+        "speaker": "Pacijent",
+        "start": 47.2,
+        "end": 50.2,
+        "text": "nam potrebno ima učiniti EKG i odrediti troponin."
+    },
+    {
+        "utterance_id": "utt_13",
+        "speaker": "Liječnik",
+        "start": 50.2,
+        "end": 52.8,
+        "text": "Samo malo, znači ovo nije začekati?"
+    },
+    {
+        "utterance_id": "utt_14",
+        "speaker": "Pacijent",
+        "start": 52.800000000000004,
+        "end": 57.00000000000001,
+        "text": "Ne, ovakve sintome treba raditi hitno, osjebno zbog kardevaskularnih i izličnih čimbernika."
+    }
+]
